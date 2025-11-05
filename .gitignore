@@ -1,0 +1,24 @@
+# deps
+node_modules/
+
+# builds
+dist/
+build/
+.out/
+.next/
+.cache/
+
+# env & local
+.env
+.env.*
+*.local
+
+# logs & coverage
+logs/
+*.log
+coverage/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
